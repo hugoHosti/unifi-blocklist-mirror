@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16 21:05 UTC",
+ "generated": "2026-12-17 05:54 UTC",
  "combined": {
-  "v4": 32187,
+  "v4": 34258,
   "v6": 84
  },
  "sources": {
   "spamhaus_drop": {
-   "fetched": "2026-12-16 21:05 UTC",
+   "fetched": "2026-12-17 05:54 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -35,7 +35,7 @@
    ]
   },
   "firehol_level1": {
-   "fetched": "2026-12-16 21:05 UTC",
+   "fetched": "2026-12-17 05:54 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -84,11 +84,11 @@
    ]
   },
   "dshield": {
-   "fetched": "2026-12-16 21:05 UTC",
+   "fetched": "2026-12-17 05:54 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 20,
+    "v4": 18,
     "v6": 0
    },
    "headers": [
@@ -104,7 +104,7 @@
       "#     PGP Sign.: https://feeds.dshield.org/block.txt.asc",
       "#",
       "#   comments: systems@isc.sans.edu",
-      "#    updated: 2026-12-16T20:15:43.777042",
+      "#    updated: 2026-12-17T05:30:38.085442",
       "#",
       "#    This list summarizes the top 20 attacking class C (/24) subnets",
       "#   over the last three days. The number of 'attacks' indicates the",
@@ -128,7 +128,7 @@
    ]
   },
   "feodo_tracker": {
-   "fetched": "2026-12-16 21:05 UTC",
+   "fetched": "2026-12-17 05:54 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -153,11 +153,11 @@
    ]
   },
   "emerging_threats": {
-   "fetched": "2026-12-16 21:05 UTC",
+   "fetched": "2026-12-17 05:54 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 1643,
+    "v4": 1640,
     "v6": 0
    },
    "headers": [
@@ -200,7 +200,7 @@
       "#  USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
       "#",
       "#",
-      "# Rev 8049",
+      "# Rev 8050",
       "# Abuse.ch C&C List",
       "# Feodo"
      ]
@@ -208,11 +208,11 @@
    ]
   },
   "ipsum_level2": {
-   "fetched": "2026-12-16 21:05 UTC",
+   "fetched": "2026-12-17 05:54 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 29113,
+    "v4": 31322,
     "v6": 0
    },
    "headers": [
@@ -223,11 +223,11 @@
    ]
   },
   "tor_exit": {
-   "fetched": "2026-12-16 21:05 UTC",
+   "fetched": "2026-12-17 05:54 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 764,
+    "v4": 770,
     "v6": 0
    },
    "headers": [
