@@ -10,7 +10,7 @@ The published `.txt` files carry no comment lines because UniFi cannot
 import files that contain them. The copyright statements and time
 stamps from the upstream files are therefore kept here instead.
 
-Generated: 2026-12-20 12:19 UTC
+Generated: 2026-12-20 21:38 UTC
 
 ## Combined list
 
@@ -29,7 +29,7 @@ Entries: 35323 IPv4, 85 IPv6
 - Licence: Spamhaus DROP Fair Use Policy
 - Files: `spamhaus_drop_v4.txt`, `spamhaus_drop_v4_cidr.txt`, `spamhaus_drop_v6.txt`, `spamhaus_drop_v6_cidr.txt`
 - In combined list: yes
-- Last fetched from upstream: 2026-12-20 12:19 UTC
+- Last fetched from upstream: 2026-12-20 21:38 UTC
 - Entries after clean-up: 1627 IPv4, 85 IPv6
 
 Unmodified header of <https://www.spamhaus.org/drop/drop.txt>:
@@ -58,7 +58,7 @@ Unmodified header of <https://www.spamhaus.org/drop/dropv6.txt>:
 - Licence: Aggregate of Spamhaus DROP, DShield and Feodo Tracker; see those sources
 - Files: `firehol_level1_v4.txt`, `firehol_level1_v4_cidr.txt`
 - In combined list: yes
-- Last fetched from upstream: 2026-12-20 12:19 UTC
+- Last fetched from upstream: 2026-12-20 21:38 UTC
 - Entries after clean-up: 4606 IPv4, 0 IPv6
 
 Unmodified header of <https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset>:
@@ -107,7 +107,7 @@ Unmodified header of <https://raw.githubusercontent.com/firehol/blocklist-ipsets
 - Licence: CC BY-NC-SA 2.5
 - Files: `dshield_v4.txt`, `dshield_v4_cidr.txt`
 - In combined list: yes
-- Last fetched from upstream: 2026-12-20 12:19 UTC
+- Last fetched from upstream: 2026-12-20 21:38 UTC
 - Entries after clean-up: 20 IPv4, 0 IPv6
 
 Unmodified header of <https://www.dshield.org/block.txt>:
@@ -122,7 +122,7 @@ Unmodified header of <https://www.dshield.org/block.txt>:
 #     PGP Sign.: https://feeds.dshield.org/block.txt.asc
 #
 #   comments: systems@isc.sans.edu
-#    updated: 2026-12-20T11:30:42.496759
+#    updated: 2026-12-20T20:45:45.122362
 #
 #    This list summarizes the top 20 attacking class C (/24) subnets
 #   over the last three days. The number of 'attacks' indicates the
@@ -151,7 +151,7 @@ Unmodified header of <https://www.dshield.org/block.txt>:
 - Licence: CC0 (abuse.ch Terms of Use)
 - Files: `feodo_tracker_v4.txt`, `feodo_tracker_v4_cidr.txt`
 - In combined list: yes
-- Last fetched from upstream: 2026-12-20 12:19 UTC
+- Last fetched from upstream: 2026-12-20 21:38 UTC
 - Entries after clean-up: 5 IPv4, 0 IPv6
 
 Unmodified header of <https://feodotracker.abuse.ch/downloads/ipblocklist.txt>:
@@ -176,7 +176,7 @@ Unmodified header of <https://feodotracker.abuse.ch/downloads/ipblocklist.txt>:
 - Licence: BSD-style licence, reproduced in the file header below
 - Files: `emerging_threats_v4.txt`, `emerging_threats_v4_cidr.txt`
 - In combined list: yes
-- Last fetched from upstream: 2026-12-20 12:19 UTC
+- Last fetched from upstream: 2026-12-20 21:38 UTC
 - Entries after clean-up: 1651 IPv4, 0 IPv6
 
 Unmodified header of <https://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt>:
@@ -231,7 +231,7 @@ Unmodified header of <https://rules.emergingthreats.net/fwrules/emerging-Block-I
 - Licence: The Unlicense
 - Files: `ipsum_level2_v4.txt`, `ipsum_level2_v4_cidr.txt`
 - In combined list: yes
-- Last fetched from upstream: 2026-12-20 12:19 UTC
+- Last fetched from upstream: 2026-12-20 21:38 UTC
 - Entries after clean-up: 32251 IPv4, 0 IPv6
 
 ## Tor exit nodes
@@ -242,5 +242,5 @@ Unmodified header of <https://rules.emergingthreats.net/fwrules/emerging-Block-I
 - Licence: See upstream
 - Files: `tor_exit_v4.txt`, `tor_exit_v4_cidr.txt`
 - In combined list: no
-- Last fetched from upstream: 2026-12-20 12:19 UTC
-- Entries after clean-up: 743 IPv4, 0 IPv6
+- Last fetched from upstream: 2026-12-20 21:38 UTC
+- Entries after clean-up: 740 IPv4, 0 IPv6
